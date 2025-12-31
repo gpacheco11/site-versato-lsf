@@ -28,7 +28,7 @@ export default function Home() {
               Blog
             </Button>
           </Link>
-          <Link href="/proposta-teresina">
+          <Link href="/area-cliente">
             <Button variant="ghost" className="text-white hover:text-[#0066CC] hover:bg-white/10">
               Área do Cliente
             </Button>

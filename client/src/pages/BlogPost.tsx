@@ -57,6 +57,11 @@ export default function BlogPost() {
                 </div>
                 <h2 className="text-2xl font-bold text-[#1A1A2E] m-0">1. Rapidez de Execução</h2>
               </div>
+              <img 
+                src="/images/blog-structure.webp" 
+                alt="Estrutura Steel Frame em montagem rápida" 
+                className="w-full h-[300px] object-cover rounded-lg mb-6 shadow-sm"
+              />
               <p>
                 O Steel Frame pode reduzir o tempo de obra em até <strong>60%</strong> comparado à alvenaria. Como os perfis são industrializados e a montagem é a seco, não há tempo de cura (secagem) de argamassa ou concreto. Uma casa que levaria 1 ano para ficar pronta pode ser entregue em 4 ou 5 meses.
               </p>
@@ -70,6 +75,11 @@ export default function BlogPost() {
                 </div>
                 <h2 className="text-2xl font-bold text-[#1A1A2E] m-0">2. Sustentabilidade e Obra Limpa</h2>
               </div>
+              <img 
+                src="/images/blog-worker.jpg" 
+                alt="Operário em obra limpa e organizada" 
+                className="w-full h-[300px] object-cover rounded-lg mb-6 shadow-sm"
+              />
               <p>
                 Esqueça as caçambas de entulho. O LSF gera menos de 1% de resíduos, enquanto a alvenaria pode chegar a 25% de desperdício. Além disso, o aço é 100% reciclável e o sistema utiliza pouquíssima água, preservando recursos naturais.
               </p>
@@ -83,6 +93,11 @@ export default function BlogPost() {
                 </div>
                 <h2 className="text-2xl font-bold text-[#1A1A2E] m-0">3. Isolamento Térmico e Acústico Superior</h2>
               </div>
+              <img 
+                src="/images/blog-house.jpg" 
+                alt="Casa com isolamento térmico eficiente" 
+                className="w-full h-[300px] object-cover rounded-lg mb-6 shadow-sm"
+              />
               <p>
                 As paredes de Steel Frame são "sanduíches" tecnológicos. Com o uso de lã de vidro ou PET no interior das paredes, o conforto térmico e acústico é muito superior ao do tijolo comum. Isso significa ambientes mais frescos no calor do Piauí e mais silêncio dentro de casa.
               </p>
@@ -109,6 +124,11 @@ export default function BlogPost() {
                 </div>
                 <h2 className="text-2xl font-bold text-[#1A1A2E] m-0">5. Precisão Orçamentária</h2>
               </div>
+              <img 
+                src="/images/blog-assembly.jpg" 
+                alt="Montagem precisa da estrutura metálica" 
+                className="w-full h-[300px] object-cover rounded-lg mb-6 shadow-sm"
+              />
               <p>
                 O pesadelo dos "aditivos de obra" é minimizado drasticamente. Como o sistema é industrializado, o orçamento é calculado com precisão de parafusos. Você sabe exatamente quanto vai gastar do início ao fim, sem surpresas desagradáveis.
               </p>

@@ -10,6 +10,7 @@ import Proposal from "./pages/Proposal";
 import Gallery from "./pages/Gallery";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
+import ClientArea from "./pages/ClientArea";
 
 
 function Router() {
@@ -17,6 +18,7 @@ function Router() {
     <Switch>
       <Route path={"/"} component={Home} />
       <Route path={"/proposta-teresina"} component={Proposal} />
+      <Route path={"/area-cliente"} component={ClientArea} />
       <Route path={"/galeria"} component={Gallery} />
       <Route path={"/blog"} component={Blog} />
       <Route path={"/blog/vantagens-steel-frame"} component={BlogPost} />
