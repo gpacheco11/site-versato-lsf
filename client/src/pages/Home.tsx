@@ -23,6 +23,11 @@ export default function Home() {
               Obras Executadas
             </Button>
           </Link>
+          <Link href="/blog">
+            <Button variant="ghost" className="text-white hover:text-[#0066CC] hover:bg-white/10">
+              Blog
+            </Button>
+          </Link>
           <Link href="/proposta-teresina">
             <Button variant="ghost" className="text-white hover:text-[#0066CC] hover:bg-white/10">
               Área do Cliente
