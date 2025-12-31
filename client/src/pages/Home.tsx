@@ -65,7 +65,7 @@ export default function Home() {
         <div className="mt-20 w-full max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-white/10 relative group">
           <div className="absolute inset-0 bg-gradient-to-t from-[#1A1A2E] via-transparent to-transparent opacity-60 z-10"></div>
           <img 
-            src="/images/casacor_01.png" 
+            src="/images/steel-framing-1.jpg" 
             alt="Obra Versato Steel Frame" 
             className="w-full h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700"
             onError={(e) => {
