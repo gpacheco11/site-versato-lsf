@@ -7,7 +7,7 @@ interface SEOProps {
   image?: string;
 }
 
-export function SEO({ title, description, canonical, image = "/VST-logo@2x.png" }: SEOProps) {
+export function SEO({ title, description, canonical, image = "/vst-logo-2x.png" }: SEOProps) {
   const siteTitle = "Versato Steel Frame";
   const fullTitle = `${title} | ${siteTitle}`;
 
