@@ -1,15 +1,18 @@
 import { PricingCard } from "@/components/PricingCard";
 import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Calendar, CheckCircle, Clock, Hammer, MapPin, Phone } from "lucide-react";
+import { ArrowRight, Calendar, CheckCircle, Clock, Hammer, MapPin, Phone, Image as ImageIcon } from "lucide-react";
+import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { Link } from "wouter";
 
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col font-sans">
+      <WhatsAppButton />
       {/* Hero Section */}
       <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-[#1A1A2E]">
-        <div className="absolute inset-0 z-0 opacity-20 bg-[url('/bg-dark.png')] bg-cover bg-center" />
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#1A1A2E]" />
+        <div className="absolute inset-0 z-0 opacity-100 bg-[url('/bg-dark.png')] bg-cover bg-center" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#1A1A2E]/80 to-[#1A1A2E]/90" />
         
         <div className="container relative z-10 text-center text-white">
           <img src="/logo-white.png" alt="Versato Steel Frame" className="h-24 mx-auto mb-8" />
@@ -22,14 +25,22 @@ export default function Home() {
           <p className="text-xl md:text-2xl text-gray-300 mb-8 max-w-2xl mx-auto">
             Teresina Shopping • Grupo Claudino
           </p>
-          <Button className="bg-[#0066CC] hover:bg-[#0055AA] text-white px-8 py-6 text-lg font-bold uppercase tracking-wide rounded-md">
-            Ver Opções de Investimento <ArrowRight className="ml-2 w-5 h-5" />
-          </Button>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button className="bg-[#0066CC] hover:bg-[#0055AA] text-white px-8 py-6 text-lg font-bold uppercase tracking-wide rounded-md">
+              Ver Opções de Investimento <ArrowRight className="ml-2 w-5 h-5" />
+            </Button>
+            <Link href="/obras">
+              <Button variant="outline" className="border-white text-white hover:bg-white/10 px-8 py-6 text-lg font-bold uppercase tracking-wide rounded-md">
+                <ImageIcon className="mr-2 w-5 h-5" /> Veja Nossas Obras
+              </Button>
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* About Project Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('/bg-light.png')] opacity-30 bg-cover bg-center pointer-events-none" />
         <div className="container">
           <SectionHeader 
             title="Sobre o Projeto" 
@@ -85,8 +96,8 @@ export default function Home() {
       </section>
 
       {/* Pricing Section */}
-      <section className="py-20 bg-gray-50 relative">
-        <div className="absolute inset-0 bg-[url('/bg-light.png')] opacity-50" />
+      <section className="py-20 bg-gray-50 relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('/bg-light.png')] opacity-60 bg-cover bg-center pointer-events-none" />
         <div className="container relative z-10">
           <SectionHeader 
             title="Resumo de Investimento" 
@@ -146,7 +157,8 @@ export default function Home() {
       </section>
 
       {/* Comparison Section */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('/bg-light.png')] opacity-30 bg-cover bg-center pointer-events-none" />
         <div className="container">
           <SectionHeader 
             title="Por que Steel Frame?" 
@@ -196,7 +208,7 @@ export default function Home() {
 
       {/* Timeline Section */}
       <section className="py-20 bg-[#1A1A2E] text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/bg-dark.png')] opacity-30" />
+        <div className="absolute inset-0 bg-[url('/bg-dark.png')] opacity-40 bg-cover bg-center" />
         <div className="container relative z-10">
           <SectionHeader 
             title="Cronograma de Execução" 
@@ -257,7 +269,7 @@ export default function Home() {
               </div>
               <div className="text-left">
                 <p className="text-sm text-gray-400">Fale com Gabriel Pacheco</p>
-                <p className="font-bold">(98) 98118-2870</p>
+                <p className="font-bold">(86) 99861-7153</p>
               </div>
             </div>
             <div className="flex items-center justify-center gap-3">
