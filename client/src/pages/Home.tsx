@@ -2,10 +2,15 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Hammer, HardHat, MapPin } from "lucide-react";
 import { Link } from "wouter";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { SEO } from "@/components/SEO";
 
 export default function Home() {
   return (
     <div className="min-h-screen bg-[#1A1A2E] text-white font-['Montserrat'] relative overflow-hidden">
+      <SEO 
+        title="Construtora Especialista em Light Steel Frame no Piauí"
+        description="A Versato Steel Frame é referência em construção a seco no Piauí. Obras rápidas, limpas e sustentáveis com tecnologia Light Steel Framing. Conheça nossos projetos."
+      />
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-10 pointer-events-none bg-[url('/bg_versato_dark_01(1).png')] bg-repeat"></div>
       

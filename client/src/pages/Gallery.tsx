@@ -1,5 +1,6 @@
 import { SectionHeader } from "@/components/SectionHeader";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { SEO } from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { ArrowLeft, Check, MapPin } from "lucide-react";
 import { Link } from "wouter";
@@ -94,6 +95,10 @@ const projects = [
 export default function Gallery() {
   return (
     <div className="min-h-screen flex flex-col font-sans bg-gray-50">
+      <SEO 
+        title="Galeria de Obras Executadas - Versato Steel Frame"
+        description="Confira nosso portfólio de obras em Light Steel Frame: fachadas, ampliações, paredes corta-fogo e estruturas comerciais. Qualidade e precisão."
+      />
       <WhatsAppButton />
       
       {/* Header */}

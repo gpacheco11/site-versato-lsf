@@ -3,11 +3,16 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Calendar, CheckCircle, Clock, Hammer, MapPin, Phone, Image as ImageIcon } from "lucide-react";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { SEO } from "@/components/SEO";
 import { Link } from "wouter";
 
-export default function Home() {
+export default function Proposal() {
   return (
     <div className="min-h-screen flex flex-col font-sans">
+      <SEO 
+        title="Proposta Comercial - Divisória de Compartimentação Teresina Shopping"
+        description="Proposta técnica e comercial para execução de divisória de compartimentação em Light Steel Frame no Teresina Shopping. Obra rápida e limpa."
+      />
       <WhatsAppButton />
       {/* Hero Section */}
       <section className="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden bg-[#1A1A2E]">
