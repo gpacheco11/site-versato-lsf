@@ -16,7 +16,7 @@ export default function Home() {
       
       {/* Navbar */}
       <nav className="relative z-10 container mx-auto px-6 py-6 flex justify-between items-center">
-        <img src="/VST-logo@2x.png" alt="Versato Steel Frame" className="h-12 object-contain" />
+        <img src="/logo-white.png" alt="Versato Steel Frame" className="h-12 object-contain" />
         <div className="hidden md:flex gap-6">
           <Link href="/galeria">
             <Button variant="ghost" className="text-white hover:text-[#0066CC] hover:bg-white/10">
@@ -69,7 +69,7 @@ export default function Home() {
             alt="Obra Versato Steel Frame" 
             className="w-full h-[500px] object-cover transform group-hover:scale-105 transition-transform duration-700"
             onError={(e) => {
-              e.currentTarget.src = "https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=2000&auto=format&fit=crop";
+              e.currentTarget.src = "https://ecohaus.arq.br/2024/07/03/tudo-o-que-voce-precisa-saber-sobre-steel-frame/";
             }}
           />
           <div className="absolute bottom-0 left-0 right-0 p-8 z-20 text-left">
@@ -87,7 +87,7 @@ export default function Home() {
         <div className="container mx-auto px-6 py-12">
           <div className="grid md:grid-cols-3 gap-8 items-center text-center md:text-left">
             <div>
-              <img src="/VST-logo@2x.png" alt="Versato" className="h-8 object-contain mb-4 mx-auto md:mx-0 opacity-80" />
+              <img src="/logo-white.png" alt="Versato" className="h-8 object-contain mb-4 mx-auto md:mx-0 opacity-80" />
               <p className="text-gray-400 text-sm">
                 Versato Construtora LTDA <br />
                 CNPJ: 46.737.050/0001-57
